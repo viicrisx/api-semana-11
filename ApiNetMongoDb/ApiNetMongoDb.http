@@ -1,0 +1,6 @@
+@ApiNetMongoDb_HostAddress = http://localhost:5103
+
+GET {{ApiNetMongoDb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
